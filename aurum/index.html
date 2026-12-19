@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURUM | Luxury Automotive Excellence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <header class="nav">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-mark">◆</span>
+        <span class="logo-text">AURUM</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#specs">Specifications</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#contact">Reserve</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-canvas" id="hero-canvas"></div>
+      <div class="hero-content">
+        <div class="hero-badge">2024 Limited Edition</div>
+        <h1 class="hero-title">
+          <span class="title-line">AURUM</span>
+          <span class="title-line">AURELION</span>
+        </h1>
+        <p class="hero-subtitle">Where engineering transcends into art. Handcrafted for the few who demand the extraordinary.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value" data-target="3.2">0</span>
+            <span class="stat-unit">s</span>
+            <span class="stat-label">0-100 km/h</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-target="380">0</span>
+            <span class="stat-unit">km/h</span>
+            <span class="stat-label">Top Speed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-target="1200">0</span>
+            <span class="stat-unit">HP</span>
+            <span class="stat-label">Peak Power</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" data-target="99">0</span>
+            <span class="stat-unit">Units</span>
+            <span class="stat-label">Worldwide</span>
+          </div>
+        </div>
+        <a href="#specs" class="hero-scroll">
+          <span>Explore</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 5v14M19 12l-7 7-7-7"/>
+          </svg>
+        </a>
+      </div>
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll to Begin</span>
+      </div>
+    </section>
+
+    <section id="specs" class="specs">
+      <div class="section-header">
+        <span class="section-tag">Engineering</span>
+        <h2 class="section-title">Precision<br>Redefined</h2>
+      </div>
+      <div class="specs-grid">
+        <article class="spec-card" data-scroll>
+          <div class="spec-icon">⚡</div>
+          <h3>Twin-Turbo V12</h3>
+          <p class="spec-value">6.0L Biturbo</p>
+          <p class="spec-desc">Hand-assembled by a single master technician. 1200 HP at 8,500 RPM with 1,400 Nm of torque available from 3,200 RPM.</p>
+          <div class="spec-bar"><div class="spec-fill" style="--width: 100%"></div></div>
+        </article>
+        <article class="spec-card" data-scroll>
+          <div class="spec-icon">⚙️</div>
+          <h3>8-Speed DCT</h3>
+          <p class="spec-value">Lightning Shift</p>
+          <p class="spec-desc">Dual-clutch transmission with predictive shifting. 0.04s gear changes. Launch control with adjustable traction mapping.</p>
+          <div class="spec-bar"><div class="spec-fill" style="--width: 95%"></div></div>
+        </article>
+        <article class="spec-card" data-scroll>
+          <div class="spec-icon">🏎️</div>
+          <h3>Active Aero</h3>
+          <p class="spec-value">Adaptive Downforce</p>
+          <p class="spec-desc">Real-time adjustable front splitter, rear diffuser & active rear wing. 450kg downforce at 300 km/h. Drag coefficient: 0.28.</p>
+          <div class="spec-bar"><div class="spec-fill" style="--width: 90%"></div></div>
+        </article>
+        <article class="spec-card" data-scroll>
+          <div class="spec-icon">🛑</div>
+          <h3>Carbon Ceramics</h3>
+          <p class="spec-value">420mm / 380mm</p>
+          <p class="spec-desc">10-piston front, 4-piston rear calipers. Fade-free stopping from 300 km/h. Optional track compound available.</p>
+          <div class="spec-bar"><div class="spec-fill" style="--width: 88%"></div></div>
+        </article>
+      </div>
+      <div class="specs-3d" id="specs-canvas"></div>
+    </section>
+
+    <section id="craft" class="craft">
+      <div class="section-header">
+        <span class="section-tag">Artistry</span>
+        <h2 class="section-title">Crafted by<br>Human Hands</h2>
+      </div>
+      <div class="craft-content">
+        <div class="craft-text" data-scroll>
+          <p>Every Aurelion begins as a vision. Over <strong>2,400 hours</strong> of meticulous craftsmanship transform raw materials into automotive sculpture.</p>
+          <p>Our <em>Atelier Division</em> in Maranello assigns a single master artisan to each vehicle. From the hand-stitched diamond-quilted leather to the hand-polished aluminum switches — no detail escapes their touch.</p>
+          <div class="craft-highlights">
+            <div class="highlight" data-scroll>
+              <span class="highlight-num">01</span>
+              <div>
+                <h4>Bespoke Interior</h4>
+                <p>32 leather hues, 12 stitch patterns, personalized monograms</p>
+              </div>
+            </div>
+            <div class="highlight" data-scroll>
+              <span class="highlight-num">02</span>
+              <div>
+                <h4>Audio Excellence</h4>
+                <p>24-speaker Burmester 4D system with seat-integrated transducers</p>
+              </div>
+            </div>
+            <div class="highlight" data-scroll>
+              <span class="highlight-num">03</span>
+              <div>
+                <h4>Timepiece Integration</h4>
+                <p>Dashboard-mounted Swiss tourbillon, synchronized with vehicle telemetry</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="craft-visual" id="craft-canvas"></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="section-header">
+        <span class="section-tag">Perspective</span>
+        <h2 class="section-title">Every Angle<br>A Masterpiece</h2>
+      </div>
+      <div class="gallery-track" id="gallery-track">
+        <div class="gallery-slide" data-scroll data-speed="0.5">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1600&q=80" alt="Aurelion Front" loading="lazy">
+          <div class="slide-overlay">
+            <span class="slide-label">Front Fascia</span>
+            <h3>Predatory Elegance</h3>
+          </div>
+        </div>
+        <div class="gallery-slide" data-scroll data-speed="0.8">
+          <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=1600&q=80" alt="Aurelion Side" loading="lazy">
+          <div class="slide-overlay">
+            <span class="slide-label">Side Profile</span>
+            <h3>Sculpted Flow</h3>
+          </div>
+        </div>
+        <div class="gallery-slide" data-scroll data-speed="1.2">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=80" alt="Aurelion Rear" loading="lazy">
+          <div class="slide-overlay">
+            <span class="slide-label">Rear Quarter</span>
+            <h3>Light Signature</h3>
+          </div>
+        </div>
+        <div class="gallery-slide" data-scroll data-speed="0.6">
+          <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1600&q=80" alt="Aurelion Interior" loading="lazy">
+          <div class="slide-overlay">
+            <span class="slide-label">Cockpit</span>
+            <h3>Command Center</h3>
+          </div>
+        </div>
+        <div class="gallery-slide" data-scroll data-speed="1.0">
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1600&q=80" alt="Aurelion Detail" loading="lazy">
+          <div class="slide-overlay">
+            <span class="slide-label">Detail</span>
+            <h3>Jewel-Like Precision</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-content">
+        <div class="contact-info" data-scroll>
+          <span class="section-tag">Exclusive</span>
+          <h2 class="section-title">Reserve Your<br>Aurelion</h2>
+          <p>Only 99 examples will ever exist. Each built to the exact specifications of its owner. Begin your commission by submitting an expression of interest.</p>
+          <div class="contact-details">
+            <div class="detail">
+              <span class="detail-label">Atelier Location</span>
+              <span class="detail-value">Via Abetone Inferiore 4, Maranello, Italy</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Commission Line</span>
+              <span class="detail-value">+39 0536 949 111</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Digital Concierge</span>
+              <span class="detail-value">commission@aurum-automotive.com</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" data-scroll>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+          <div class="form-group">
+            <label for="message">Vision & Preferences</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe your ideal specification..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <span>Submit Commission</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-mark">◆</span>
+        <span class="logo-text">AURUM</span>
+        <p>Automotive excellence since 2024. Handcrafted in Maranello, Italy.</p>
+      </div>
+      <nav class="footer-nav">
+        <h4>Explore</h4>
+        <a href="#hero">Aurelion</a>
+        <a href="#specs">Specifications</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <nav class="footer-nav">
+        <h4>Services</h4>
+        <a href="#">Commission</a>
+        <a href="#">Atelier Visit</a>
+        <a href="#">Concierge</a>
+        <a href="#">Heritage</a>
+      </nav>
+      <nav class="footer-nav">
+        <h4>Legal</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Aurum Automotive. All rights reserved.</p>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.44 24.12 24.12 0 0 1 14.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.44 24.12 24.12 0 0 1-14.2 0A2 2 0 0 1 2.5 17"/><path d="M10 10.5l7 3.5-7 3.5v-7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "gsap": "https://unpkg.com/gsap@3.12.5/index.js",
+      "ScrollTrigger": "https://unpkg.com/gsap@3.12.5/ScrollTrigger.js",
+      "lenis": "https://unpkg.com/lenis@1.1.13/dist/lenis.mjs"
+    }
+  }
+  </script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
